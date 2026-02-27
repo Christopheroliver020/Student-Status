@@ -1,0 +1,122 @@
+*{
+    font-family:sans-serif;
+}
+body{
+    margin:0;
+    padding:0;
+    background-color:black;
+}
+main{
+    justify-content:center;
+    align-items:center;
+    display:flex;
+    width:100%;
+    height:100vh;
+}
+.container-main{
+    background-color:white;
+    min-width:80%;
+    height:80vh;
+    border-radius:20px;
+    margin:50px;
+}
+.head-title{
+    width:100%;
+    height:50px;
+    background-color:rgb(0, 147, 206);
+    justify-content:center;
+    align-items:center;
+    display:flex;
+    border-top-right-radius:20px;
+    border-top-left-radius:20px;
+    color:white;
+}
+.container-content{
+    justify-content:center;
+    align-items:center;
+    display:flex;
+    min-width:80%;
+    min-height:450px;
+}
+#box-content{
+    height:450px;
+    width:100%;
+    justify-items:center;
+    align-content:flex-start;
+    flex-direction:column;
+    padding:20px;
+}
+#input{
+    justify-items:center;
+    align-content:center;
+    flex-direction:column;
+    height:50px;
+    width:100%;
+    font-size:13pt;
+    font-weight:bold;
+    margin:10px;
+}
+label, input{
+    width:85%;
+}
+input{
+    height:20px;
+    padding:5px;
+    font-size:13pt;
+    outline:none;
+}
+button{
+    height:35px;
+    width:50%;
+    padding:5px;
+    font-size:15pt;
+    font-weight:bold;
+    border-radius:10px;
+    border:none;
+    background-color:rgb(0, 147, 206);
+    color:white;
+}
+button:hover{
+    height:35px;
+    width:50%;
+    padding:5px;
+    font-size:15pt;
+    font-weight:bold;
+    border-radius:10px;
+    border:none;
+    background-color:rgb(0, 117, 163);
+    cursor: pointer;
+    color:white;
+}
+table{
+    border:none;
+}
+th{
+    border:none;
+}
+td{
+    font-size:10pt;
+    text-align:center;
+    border:none;
+    min-width:75px;
+}
+td a{
+    text-decoration:none;
+    color:black;
+    background-color:red;
+    padding:10px;
+    cursor: pointer;
+    color:white;
+    border-radius:10px;
+    font-weight:bold;
+}
+td a:hover{
+    text-decoration:none;
+    color:black;
+    background-color:rgb(180, 3, 3);
+    padding:10px;
+    cursor: pointer;
+    color:white;
+    border-radius:10px;
+    font-weight:bold;
+}
